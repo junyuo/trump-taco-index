@@ -1,14 +1,14 @@
 {
   "asOf": "2026-12-02T00:00:00Z",
-  "lastSuccessfulUpdate": "2026-12-03T07:04:06.926Z",
+  "lastSuccessfulUpdate": "2026-12-04T07:51:40.615Z",
   "dataMode": "delayed",
   "index": {
-    "score": 8,
-    "compositeZ": 0.2739742662279162,
+    "score": 9,
+    "compositeZ": 0.28466431464240505,
     "status": "還沒開火",
     "scoreAsOf": "2026-12-02",
     "previousScore": 8,
-    "scoreChange": 0
+    "scoreChange": 1
   },
   "indicators": {
     "brent": {
@@ -29,16 +29,16 @@
     },
     "us10y": {
       "label": "US 10Y Treasury",
-      "latestValue": 5.06,
-      "latestObservationDate": "2026-12-01",
-      "latestDailyChangePercent": 2.636916835699795,
-      "alignedValue": 5.06,
-      "alignedObservationDate": "2026-12-01",
+      "latestValue": 5.07,
+      "latestObservationDate": "2026-12-02",
+      "latestDailyChangePercent": 0.19762845849803706,
+      "alignedValue": 5.07,
+      "alignedObservationDate": "2026-12-02",
       "unit": "%",
-      "zScore": 0.17108979985945874,
-      "pressureZ": 0.17108979985945874,
+      "zScore": 0.21384999351741402,
+      "pressureZ": 0.21384999351741402,
       "weight": 0.25,
-      "contribution": 0.042772449964864685,
+      "contribution": 0.053462498379353504,
       "source": "Federal Reserve Bank of St. Louis (FRED), DGS10",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
       "dataStatus": "delayed"

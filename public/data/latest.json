@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-02T00:00:00Z",
-  "lastSuccessfulUpdate": "2026-12-04T20:44:53.026Z",
+  "lastSuccessfulUpdate": "2026-12-05T07:37:31.801Z",
   "dataMode": "delayed",
   "index": {
     "score": 9,
@@ -29,9 +29,9 @@
     },
     "us10y": {
       "label": "US 10Y Treasury",
-      "latestValue": 5.07,
-      "latestObservationDate": "2026-12-02",
-      "latestDailyChangePercent": 0.19762845849803706,
+      "latestValue": 5.08,
+      "latestObservationDate": "2026-12-03",
+      "latestDailyChangePercent": 0.1972386587771161,
       "alignedValue": 5.07,
       "alignedObservationDate": "2026-12-02",
       "unit": "%",

@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-15T00:00:00Z",
-  "lastSuccessfulUpdate": "2026-12-16T23:59:40.693Z",
+  "asOf": "2026-12-16T00:00:00Z",
+  "lastSuccessfulUpdate": "2026-12-17T05:44:49.129Z",
   "dataMode": "delayed",
   "index": {
-    "score": 23,
-    "compositeZ": 0.7647382647258529,
+    "score": 20,
+    "compositeZ": 0.6638028780967413,
     "status": "還沒開火",
-    "scoreAsOf": "2026-12-15",
-    "previousScore": 22,
-    "scoreChange": 1
+    "scoreAsOf": "2026-12-16",
+    "previousScore": 23,
+    "scoreChange": -3
   },
   "indicators": {
     "brent": {
@@ -61,16 +61,16 @@
     },
     "sp500": {
       "label": "S&P 500",
-      "latestValue": 6893.46,
-      "latestObservationDate": "2026-12-15",
-      "latestDailyChangePercent": -1.3045881069441525,
-      "alignedValue": 6893.46,
-      "alignedObservationDate": "2026-12-15",
+      "latestValue": 6974.08,
+      "latestObservationDate": "2026-12-16",
+      "latestDailyChangePercent": 1.1695142932576659,
+      "alignedValue": 6974.08,
+      "alignedObservationDate": "2026-12-16",
       "unit": "points",
-      "zScore": -2.6742470533531084,
-      "pressureZ": 2.6742470533531084,
+      "zScore": -2.16957012020755,
+      "pressureZ": 2.16957012020755,
       "weight": 0.2,
-      "contribution": 0.5348494106706217,
+      "contribution": 0.43391402404151,
       "source": "Federal Reserve Bank of St. Louis (FRED), SP500",
       "sourceUrl": "https://fred.stlouisfed.org/series/SP500",
       "dataStatus": "delayed"

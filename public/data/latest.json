@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-16T00:00:00Z",
-  "lastSuccessfulUpdate": "2026-12-17T21:59:51.721Z",
+  "lastSuccessfulUpdate": "2026-12-18T21:54:56.037Z",
   "dataMode": "delayed",
   "index": {
     "score": 20,
@@ -29,9 +29,9 @@
     },
     "us10y": {
       "label": "US 10Y Treasury",
-      "latestValue": 4.9,
-      "latestObservationDate": "2026-12-16",
-      "latestDailyChangePercent": 1.2396694214876136,
+      "latestValue": 4.99,
+      "latestObservationDate": "2026-12-17",
+      "latestDailyChangePercent": 1.8367346938775482,
       "alignedValue": 4.9,
       "alignedObservationDate": "2026-12-16",
       "unit": "%",
@@ -61,9 +61,9 @@
     },
     "sp500": {
       "label": "S&P 500",
-      "latestValue": 6974.08,
-      "latestObservationDate": "2026-12-16",
-      "latestDailyChangePercent": 1.1695142932576659,
+      "latestValue": 7196.6,
+      "latestObservationDate": "2026-12-17",
+      "latestDailyChangePercent": 3.190671744516846,
       "alignedValue": 6974.08,
       "alignedObservationDate": "2026-12-16",
       "unit": "points",
